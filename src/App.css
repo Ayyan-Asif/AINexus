@@ -1,0 +1,116 @@
+#root {
+  min-height: 100vh;
+}
+
+.layout {
+  min-height: 100vh;
+}
+
+main {
+  min-height: 70vh;
+}
+
+.section {
+  padding: 90px 0;
+}
+
+.section-label {
+  color: var(--accent-sand);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.muted-text {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+.categories-hero {
+  padding: 100px 0 70px;
+  border-bottom: 1px solid var(--border);
+}
+
+.categories-hero .section-title {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  margin: 24px 0;
+  line-height: 1.1;
+}
+
+.categories-hero p {
+  max-width: 520px;
+  line-height: 1.8;
+}
+.category-details-hero {
+  padding: 70px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.category-details-hero .section-title {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  margin: 25px 0 15px;
+}
+
+.category-details-hero p {
+  max-width: 550px;
+  line-height: 1.8;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  margin-bottom: 55px;
+}
+
+.back-link:hover {
+  color: var(--accent-sand);
+}
+.explore-search {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 600px;
+  margin-top: 35px;
+  padding: 8px 10px 8px 18px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-secondary);
+}
+
+.explore-search input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-primary);
+  font: inherit;
+}
+
+.explore-search input::placeholder {
+  color: var(--text-secondary);
+}
+
+.explore-search button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  background: var(--accent-terracotta);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font: inherit;
+}

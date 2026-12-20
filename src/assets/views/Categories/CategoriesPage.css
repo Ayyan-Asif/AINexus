@@ -1,0 +1,359 @@
+/* ==========================
+   HERO
+========================== */
+
+.category-directory-hero {
+  padding: 100px 0 80px;
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border);
+}
+
+.category-directory-hero .section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.category-directory-hero h1 {
+  max-width: 850px;
+  margin: 25px 0 18px;
+  color: var(--text-primary);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(42px, 5vw, 66px);
+  line-height: 1.12;
+}
+
+.category-directory-hero h1 span {
+  display: block;
+  color: var(--accent-sand);
+}
+
+.category-directory-hero > .container > p {
+  max-width: 580px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Hero Stats */
+
+.category-hero-stats {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  margin-top: 55px;
+}
+
+.category-hero-stats div:not(.category-stat-divider) {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.category-hero-stats strong {
+  color: var(--accent-sand);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 30px;
+}
+
+.category-hero-stats span {
+  color: var(--text-secondary);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.category-stat-divider {
+  width: 1px;
+  height: 43px;
+  background: var(--border);
+}
+
+/* ==========================
+   CONTENT
+========================== */
+
+.category-directory-content {
+  padding: 85px 0 100px;
+  background: var(--bg-secondary);
+}
+
+.category-directory-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.category-directory-heading h2 {
+  margin: 17px 0 10px;
+  color: var(--text-primary);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(32px, 4vw, 44px);
+}
+
+.category-directory-heading h2 span {
+  color: var(--accent-sand);
+}
+
+.category-directory-heading p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.category-browse-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding-bottom: 5px;
+  color: var(--accent-sand);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: gap 0.2s;
+}
+
+.category-browse-all:hover {
+  gap: 15px;
+}
+
+/* ==========================
+   CATEGORY GRID
+========================== */
+
+.category-directory-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.category-directory-grid > article {
+  min-width: 0;
+}
+
+.category-directory-card {
+  min-height: 285px;
+  display: flex;
+  flex-direction: column;
+  padding: 27px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.25s, background 0.25s;
+}
+
+.category-directory-card:hover {
+  border-color: rgba(213, 197, 165, 0.4);
+}
+
+.category-directory-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category-directory-icon {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+}
+
+.category-directory-number {
+  color: var(--text-secondary);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+/* Icon Colours */
+
+.category-directory-card.rose .category-directory-icon {
+  background: rgba(183, 110, 80, 0.16);
+  color: #C58C78;
+}
+
+.category-directory-card.olive .category-directory-icon {
+  background: rgba(115, 123, 85, 0.2);
+  color: #A9B18A;
+}
+
+.category-directory-card.sand .category-directory-icon {
+  background: rgba(213, 197, 165, 0.14);
+  color: var(--accent-sand);
+}
+
+.category-directory-card.terracotta .category-directory-icon {
+  background: rgba(183, 110, 80, 0.2);
+  color: var(--accent-terracotta);
+}
+
+/* Category Information */
+
+.category-directory-info {
+  flex: 1;
+  margin-top: 28px;
+}
+
+.category-directory-info h3 {
+  color: var(--text-primary);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.category-directory-info p {
+  max-width: 300px;
+  margin-top: 10px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.category-examples {
+  display: block;
+  margin-top: 15px;
+  color: var(--accent-sand);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* Card Bottom */
+
+.category-directory-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+  padding-top: 17px;
+  border-top: 1px solid var(--border);
+}
+
+.category-directory-bottom > span:first-child {
+  color: var(--text-secondary);
+  font-size: 10px;
+}
+
+.category-explore-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--accent-sand);
+  font-size: 11px;
+  font-weight: 600;
+  transition: gap 0.2s;
+}
+
+.category-directory-card:hover .category-explore-link {
+  gap: 12px;
+}
+
+/* ==========================
+   BOTTOM CTA
+========================== */
+
+.category-directory-cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-top: 75px;
+  padding: 35px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.category-directory-cta h3 {
+  margin: 13px 0 9px;
+  color: var(--text-primary);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 25px;
+}
+
+.category-directory-cta h3 span {
+  color: var(--accent-sand);
+}
+
+.category-directory-cta p {
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.category-directory-cta > a {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 19px;
+  background: var(--accent-terracotta);
+  border-radius: 4px;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  transition: background 0.2s, gap 0.2s;
+}
+
+.category-directory-cta > a:hover {
+  background: #a45e43;
+  gap: 15px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 950px) {
+  .category-directory-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .category-directory-hero {
+    padding: 75px 0 60px;
+  }
+
+  .category-directory-content {
+    padding: 60px 0 75px;
+  }
+
+  .category-directory-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .category-directory-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .category-directory-card {
+    min-height: 260px;
+  }
+
+  .category-directory-cta {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 25px;
+  }
+
+  .category-directory-cta h3 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 400px) {
+  .category-hero-stats {
+    gap: 22px;
+  }
+
+  .category-hero-stats strong {
+    font-size: 25px;
+  }
+}

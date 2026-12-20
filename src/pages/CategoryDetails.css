@@ -1,0 +1,223 @@
+.category-details {
+  min-height: 80vh;
+  padding: 65px 0 100px;
+  background: var(--bg-primary);
+}
+
+/* Back Link */
+
+.category-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.category-back-link:hover {
+  color: var(--accent-sand);
+}
+
+/* Header */
+
+.category-details-header {
+  padding: 65px 0 50px;
+  max-width: 750px;
+}
+
+.category-details-header .section-label {
+  color: var(--accent-terracotta);
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.category-details-header h1 {
+  margin-top: 18px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.15;
+  color: var(--text-primary);
+}
+
+.category-details-header > p {
+  margin-top: 18px;
+  max-width: 600px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.category-results {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+  color: var(--text-secondary);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.category-results span:first-child {
+  color: var(--accent-sand);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Tools Grid */
+
+.category-tools-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* Tool Card */
+
+.category-tool-card {
+  min-height: 265px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  transition: border-color 0.25s, transform 0.25s;
+}
+
+.category-tool-card:hover {
+  border-color: rgba(213, 197, 165, 0.4);
+  transform: translateY(-4px);
+}
+
+.category-tool-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.category-tool-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+}
+
+.category-tool-icon.olive {
+  background: rgba(115, 123, 85, 0.2);
+  color: #A9B18A;
+}
+
+.category-tool-icon.terracotta {
+  background: rgba(183, 110, 80, 0.18);
+  color: #C58C78;
+}
+
+.category-tool-icon.sand {
+  background: rgba(213, 197, 165, 0.13);
+  color: var(--accent-sand);
+}
+
+.category-tool-pricing {
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  color: var(--text-secondary);
+  font-size: 10px;
+}
+
+.category-tool-info {
+  margin: 25px 0;
+}
+
+.category-tool-info h3 {
+  color: var(--text-primary);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 21px;
+}
+
+.category-tool-info p {
+  margin-top: 10px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Card Footer */
+
+.category-tool-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 17px;
+  border-top: 1px solid var(--border);
+}
+
+.category-tool-details,
+.category-tool-visit {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--accent-sand);
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s, gap 0.2s;
+}
+
+.category-tool-details:hover,
+.category-tool-visit:hover {
+  color: var(--accent-terracotta);
+}
+
+.category-tool-details:hover {
+  gap: 11px;
+}
+
+/* Empty State */
+
+.category-empty {
+  padding: 65px 25px;
+  border: 1px dashed var(--border);
+  text-align: center;
+}
+
+.category-empty h3 {
+  color: var(--text-primary);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 22px;
+}
+
+.category-empty p {
+  margin-top: 12px;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+  .category-tools-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .category-details {
+    padding: 45px 0 70px;
+  }
+
+  .category-details-header {
+    padding: 50px 0 35px;
+  }
+
+  .category-tools-grid {
+    grid-template-columns: 1fr;
+  }
+}

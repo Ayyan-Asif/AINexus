@@ -1,0 +1,52 @@
+/* Sign Up Page */
+
+.signup-terms {
+  align-items: flex-start;
+  line-height: 1.6;
+}
+
+.signup-terms input {
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.signup-terms span {
+  color: var(--text-secondary);
+}
+
+.auth-card {
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+/* Sign Up Responsive Adjustments */
+
+@media (min-width: 901px) {
+  .auth-page:has(.signup-terms) {
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+
+  .auth-page:has(.signup-terms) .auth-aside {
+    min-height: 700px;
+  }
+}
+
+@media (max-width: 900px) {
+  .auth-page:has(.signup-terms) .auth-aside {
+    min-height: 350px;
+  }
+}
+.auth-notice.success {
+  color: #9baa78;
+}
+
+.auth-notice.error {
+  color: #d98972;
+}
+
+.auth-submit-button:disabled,
+.auth-google-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

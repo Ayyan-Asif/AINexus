@@ -1,0 +1,158 @@
+/* About Hero */
+
+.about-hero {
+  padding: 110px 0 100px;
+  background: var(--bg-primary);
+}
+
+.about-hero .section-title {
+  max-width: 850px;
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.15;
+  margin: 25px 0;
+}
+
+.about-hero .section-title span {
+  color: var(--accent-sand);
+}
+
+.about-hero p {
+  max-width: 620px;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.about-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+  padding: 14px 20px;
+  background: var(--accent-terracotta);
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: gap 0.25s, background 0.25s;
+}
+
+.about-link:hover {
+  gap: 16px;
+  background: #a45e43;
+}
+
+/* Introduction */
+
+.about-intro {
+  background: var(--bg-secondary);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.about-grid .section-title {
+  margin-top: 18px;
+}
+
+.about-grid .section-title span {
+  color: var(--accent-sand);
+}
+
+.about-grid p {
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 20px;
+}
+
+/* Values */
+
+.about-values {
+  background: var(--bg-primary);
+}
+
+.about-values .section-title {
+  margin: 18px 0 40px;
+}
+
+.about-values .section-title span {
+  color: var(--accent-sand);
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.value-card {
+  padding: 30px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.value-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(213, 197, 165, 0.4);
+}
+
+.value-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: rgba(115, 123, 85, 0.2);
+  color: var(--accent-sand);
+  border-radius: 5px;
+  margin-bottom: 25px;
+}
+
+.value-card h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.value-card p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* CTA */
+
+.about-cta {
+  background: var(--bg-secondary);
+  text-align: center;
+}
+
+.about-cta .section-title {
+  max-width: 650px;
+  margin: auto;
+}
+
+.about-cta .section-title span {
+  color: var(--accent-sand);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 75px 0;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}
